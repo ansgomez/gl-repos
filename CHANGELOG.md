@@ -6,6 +6,10 @@ project uses [Semantic Versioning](https://semver.org/).
 
 ## [Unreleased]
 
+### Security
+
+- Build with Go 1.27.4 (fixes GO-2026-6859 in net/http).
+
 ## [0.1.1] - 2026-11-02
 
 ### Removed
